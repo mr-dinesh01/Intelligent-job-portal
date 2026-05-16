@@ -1,0 +1,1 @@
+Intelligent Job Portal is a MERN stack web app connecting job seekers and recruiters through smart skill-based matching. It features role-based access, resume management, application tracking, and ML-based job recommendations to streamline recruitment.
